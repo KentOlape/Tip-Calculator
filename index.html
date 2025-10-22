@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Tip Calculator</title>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Tip Calculator</h1>
+        <p><h3>Calculate the total amount including tip.</h3></p>
+        <div class="calculator">
+            <label for="billing">Billing Amount:</label>
+            <br>
+            <input type="number" id="billing" placeholder="Enter the billing amount">
+            <br>
+            <label for="tip">Tip Percentage:</label>
+            <br>
+            <input type="number" id="tip" placeholder="Enter the tip percentage">
+            <br>
+            
+            <button onclick="getResult()"><b>Calculate</b></button>
+        
+            <h2 id="result">Total: </h2>
+        </div>
+    </div>
+</body>
+    <script src="index.js"></script>
+</html>
